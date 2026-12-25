@@ -1,5 +1,7 @@
 # 🇹🇷 TCMB Forex Buying Integration for Odoo + Python Excel Export
 
+Sponsored by **[Codazzel](https://codazzel.com)**, a digital design and technology studio.
+
 This repository provides a dual-purpose solution for integrating **TCMB (Central Bank of Turkey)** currency rates into your workflow:
 
 1. `currency_provider_tcmb`: An Odoo 18 module to fetch **ForexBuying** rates with manual sync and historical support.
